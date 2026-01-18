@@ -1,7 +1,7 @@
 # Hi there, I'm Vishnu Pothireddy! 👋
 
 [![GitHub followers](https://img.shields.io/github/followers/pothireddyvishnu?label=Follow&style=social)](https://github.com/pothireddyvishnu)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/pothireddyvishnu)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pothireddyvishnu)
 
 ## 🚀 About Me
 
@@ -52,7 +52,7 @@ I'm a passionate developer who loves building innovative solutions and contribut
 I'm always interested in collaborating on interesting projects and connecting with fellow developers!
 
 - 💼 LinkedIn: [pothireddyvishnu](https://www.linkedin.com/in/pothireddyvishnu)
-- 📧 Email: Feel free to reach out via GitHub
+- 📧 Email: Reach out via [GitHub](https://github.com/pothireddyvishnu)
 - 🌐 Portfolio: Coming soon!
 
 ## ⚡ Fun Facts
