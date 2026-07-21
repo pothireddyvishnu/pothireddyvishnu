@@ -67,6 +67,6 @@ Currently focused on AI/ML and problem solving.
 
 ## 🌐 Connect with me
 <p align="center">
-<a href="https://www.linkedin.com/">LinkedIn</a> • 
+<a href="https://www.linkedin.com/in/pothireddyvishnu">LinkedIn</a> • 
 <a href="mailto:vishnuvardhanreddi2006@gmail.com">Email</a>
 </p>
